@@ -3,6 +3,16 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <!-- Anti-flash de tema (dark/light) - precisa rodar antes do React montar -->
+        <script>
+            (function() {
+                const stored = localStorage.getItem('theme');
+                const theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+                document.documentElement.classList.add(theme);
+            })();
+        </script>
+
         <title>Alan Borges - Front-end Developer</title>
 
         <!-- Primary Meta -->
@@ -50,7 +60,7 @@
         <meta name="twitter:url" content="https://alanborgesdev.com.br/" />
         <meta
             name="twitter:title"
-            content="Alan Borges - Front-end Developer especializado em React, TypeScript e interfaces modernas."
+            content="Alan Borges - Desenvolvedor Front-end focado em resolver problemas reais com React e TypeScript."
         />
         <meta name="twitter:image" content="/og-image.png" />
         <meta name="twitter:site" content="@alanborgesdev" />
@@ -69,7 +79,7 @@
                 "name": "Alan Borges",
                 "url": "https://alanborgesdev.com.br/",
                 "jobTitle": "Front-end Developer",
-                "description": "Front-end Developer especializado em React, TypeScript e interfaces modernas.",
+                "description": "Desenvolvedor Front-end focado em resolver problemas reais com React, TypeScript e interfaces bem construídas.",
                 "sameAs": [
                     "https://github.com/alanborgesdev",
                     "https://linkedin.com/in/alanborgesdev"
@@ -78,12 +88,10 @@
                     "React",
                     "JavaScript",
                     "TypeScript",
-                    "Node.js",
                     "UI/UX",
-                    "APIs",
+                    "APIs REST",
                     "TailwindCSS",
-                    "Frontend",
-                    "Backend"
+                    "Frontend"
                 ]
             }
         </script>
