@@ -24,6 +24,21 @@ export function ThemeToggle() {
         localStorage.setItem('theme', theme);
     }, [theme]);
 
+    useEffect(() => {
+        // Só escuta mudanças do sistema se o usuário NÃO escolheu manualmente
+        const stored = localStorage.getItem('theme');
+        if (stored) return;
+
+        const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
+
+        const handleChange = (e: MediaQueryListEvent) => {
+            setTheme(e.matches ? 'dark' : 'light');
+        };
+
+        mediaQuery.addEventListener('change', handleChange);
+        return () => mediaQuery.removeEventListener('change', handleChange);
+    }, []);
+
     const toggleTheme = () => {
         setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
     };
