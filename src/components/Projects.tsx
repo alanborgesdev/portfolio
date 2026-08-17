@@ -1,60 +1,57 @@
-import { motion } from 'framer-motion';
-import { ExternalLink, Github } from 'lucide-react';
-import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
+import { motion } from "framer-motion";
+import { ExternalLink, Github } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
 
-import pokedexVideo from '@/assets/project-pokedex.mp4';
-import newsletterVideo from '@/assets/project-newsletter.mp4';
-import movieflixImg from '@/assets/project-movieflix.webp';
-import botflixVideo from '@/assets/project-botflix.mp4';
-import landingImg from '@/assets/project-landing.webp';
+import landingImg from "@/assets/project-landing.webp";
+import auraImg from "@/assets/project-aura-design.webp";
+import marioVideo from "@/assets/project-super-mario-galaxy.mp4";
+import botflixVideo from "@/assets/project-botflix.mp4";
 
 const Projects = () => {
     const projects = [
         {
-            title: 'Pokédex',
+            title: "Pet Shop Dev | Landing Page",
             description:
-                'Uma Pokédex interativa para consumir a PokeAPI, focada em gerenciamento de estado complexo e performance. Implementei cache de requisições para evitar chamadas duplicadas e troca de temas (light/dark).',
-            tags: ['React', 'JavaScript', 'Styled-Components', 'API REST', 'Jest'],
-            demo: 'https://pokedex-ecru-seven.vercel.app',
-            repo: 'https://github.com/alanborgesdev/pokedex',
-            image: pokedexVideo,
+                "Landing page responsiva para pet shop, desenvolvida com Next.js, com foco em otimização de SEO e performance. Implementação de animações suaves e abordagem mobile-first.",
+            tags: ["Next.js", "TypeScript", "React", "Tailwind CSS", "SSR"],
+            demo: "https://petdev-landing-nextjs.vercel.app",
+            repo: "https://github.com/alanborgesdev/petdev-landing-nextjs",
+            image: landingImg,
         },
         {
-            title: 'Formulário Newsletter',
+            title: "Aura Design | Landing Page",
             description:
-                'Formulário de Newsletter com validação de campos em tempo real (client-side). Demonstra manuseio de estados de formulário, feedback de erro e lógica de submissão.',
-            tags: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'UX Design'],
-            demo: 'https://formulario-newsletter-phi.vercel.app',
-            repo: 'https://github.com/alanborgesdev/formulario-newsletter',
-            image: newsletterVideo,
+                "Landing page orientada a conversão, com hierarquia visual, copy focada em produto e desenvolvimento mobile-first alinhado a um design system próprio.",
+            tags: ["HTML", "CSS", "JavaScript", "UI Design", "Responsividade"],
+            demo: "https://alanborgesdev.github.io/aura-design/",
+            repo: "https://github.com/alanborgesdev/aura-design",
+            image: auraImg,
         },
         {
-            title: 'Pet Shop Dev | Landing Page',
+            title: "Super Mario Galaxy | Landing Page Cinematográfica",
             description:
-                'Landing page moderna e responsiva para um Pet Shop, desenvolvida com Next.js e Tailwind CSS. Demonstra uso de componentes reutilizáveis e animações.',
-            tags: ['Next.js', 'TypeScript', 'React', 'Tailwind CSS', 'SSR'],
-            demo: 'https://petdev-landing-nextjs.vercel.app',
-            repo: 'https://github.com/alanborgesdev/petdev-landing-nextjs',
-            image: landingImg, // .webp
+                "Landing page cinematográfica desenvolvida como projeto de estudo, com hero em vídeo, carrossel de trailers e um design system próprio documentado (paleta, tipografia e tokens de animação). Projeto conceitual para fins educacionais/portfólio.",
+            tags: ["HTML5", "CSS3", "JavaScript", "Motion Design"],
+            demo: "https://alanborgesdev.github.io/super-mario-galaxy/",
+            repo: "https://github.com/alanborgesdev/super-mario-galaxy",
+            image: marioVideo,
         },
         {
-            title: 'BotFlix',
+            title: "BotFlix",
             description:
-                'Seu assistente pessoal para encontrar o filme perfeito. Feito com HTML, CSS, JavaScript puro e n8n, consumindo a API do TMDB.',
-            tags: ['HTML', 'CSS', 'JavaScript', 'TMDB API', 'n8n'],
-            demo: 'https://alanborgesdev.github.io/botflix-n8n',
-            repo: 'https://github.com/alanborgesdev/botflix-n8n',
-            image: botflixVideo, // .mp4
-        },
-        {
-            title: 'API MovieFlix',
-            description:
-                'API RESTful para gerenciamento de filmes, construída com Node.js, Express, Prisma e TypeScript. Inclui documentação com Swagger.',
-            tags: ['Node.js', 'TypeScript', 'React', 'PostgreSQL', 'Prisma'],
-            demo: 'none',
-            repo: 'https://github.com/alanborgesdev/movieflix-api',
-            image: movieflixImg, // .webp
+                "Assistente web que recomenda filmes personalizados a partir de uma descrição livre do usuário. Integra um workflow em n8n com IA generativa (Google Gemini) e a API do TMDB.",
+            tags: [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "n8n",
+                "TMDB API",
+                "IA Generativa",
+            ],
+            demo: "https://alanborgesdev.github.io/botflix-n8n",
+            repo: "https://github.com/alanborgesdev/botflix-n8n",
+            image: botflixVideo,
         },
     ];
 
@@ -68,7 +65,7 @@ const Projects = () => {
                     transition={{ duration: 0.6 }}
                 >
                     <h2 className="font-mono text-2xl sm:text-3xl md:text-4xl font-bold mb-8 md:mb-12 text-center">
-                        <span className="text-accent">{'>'}</span> Meus Projetos
+                        <span className="text-accent">{">"}</span> Meus Projetos
                     </h2>
 
                     <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
@@ -78,12 +75,15 @@ const Projects = () => {
                                 initial={{ opacity: 0, y: 20 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
-                                transition={{ duration: 0.5, delay: index * 0.1 }}
+                                transition={{
+                                    duration: 0.5,
+                                    delay: index * 0.1,
+                                }}
                                 className="glass-card shadow-card rounded-xl overflow-hidden hover:shadow-glow transition-all duration-300 group flex flex-col border-primary/20 hover:border-primary/40"
                             >
                                 <div className="relative aspect-video w-full overflow-hidden bg-muted">
                                     {/* Verifica se o caminho do arquivo termina com '.mp4' para decidir a tag a usar */}
-                                    {project.image.endsWith('.mp4') ? (
+                                    {project.image.endsWith(".mp4") ? (
                                         <video
                                             src={project.image}
                                             // 🚀 CORREÇÃO DE PERFORMANCE: IMPEDE O DOWNLOAD INICIAL
@@ -102,11 +102,15 @@ const Projects = () => {
                                                 // Cria o caminho para o arquivo .vtt (você precisa criar este arquivo)
                                                 src={`/assets/${project.title
                                                     .toLowerCase()
-                                                    .replace(/ /g, '-')}-captions.vtt`}
+                                                    .replace(
+                                                        / /g,
+                                                        "-",
+                                                    )}-captions.vtt`}
                                                 label="Português"
                                                 default
                                             />
-                                            Seu navegador não suporta a tag de vídeo.
+                                            Seu navegador não suporta a tag de
+                                            vídeo.
                                         </video>
                                     ) : (
                                         <img
@@ -127,7 +131,7 @@ const Projects = () => {
                                     </p>
 
                                     <div className="flex flex-wrap gap-2 mb-4">
-                                        {project.tags.map(tag => (
+                                        {project.tags.map((tag) => (
                                             <Badge
                                                 key={tag}
                                                 variant="secondary"
@@ -139,7 +143,7 @@ const Projects = () => {
                                     </div>
 
                                     <div className="flex flex-col sm:flex-row gap-2 sm:gap-3 pt-4 border-t border-border/50">
-                                        {project.demo !== 'none' && (
+                                        {project.demo !== "none" && (
                                             <Button
                                                 variant="outline"
                                                 size="sm"
@@ -151,7 +155,10 @@ const Projects = () => {
                                                     target="_blank"
                                                     rel="noopener noreferrer"
                                                 >
-                                                    <ExternalLink size={16} className="mr-2" />
+                                                    <ExternalLink
+                                                        size={16}
+                                                        className="mr-2"
+                                                    />
                                                     Demo
                                                 </a>
                                             </Button>
@@ -167,7 +174,10 @@ const Projects = () => {
                                                 target="_blank"
                                                 rel="noopener noreferrer"
                                             >
-                                                <Github size={16} className="mr-2" />
+                                                <Github
+                                                    size={16}
+                                                    className="mr-2"
+                                                />
                                                 Código
                                             </a>
                                         </Button>

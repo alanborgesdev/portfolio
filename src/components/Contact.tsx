@@ -1,34 +1,35 @@
-import { motion } from 'framer-motion';
-import { Mail, Linkedin, Github, Send } from 'lucide-react';
-import { Button } from '@/components/ui/button';
-import { Input } from '@/components/ui/input';
-import { Textarea } from '@/components/ui/textarea';
-import { useContactForm } from '@/hooks/useContactForm';
-import { useNotification } from '@/hooks/useNotification';
-import { Notification } from '@/components/ui/notification';
+import { motion } from "framer-motion";
+import { Mail, Linkedin, Github, Send } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { useContactForm } from "@/hooks/useContactForm";
+import { useNotification } from "@/hooks/useNotification";
+import { Notification } from "@/components/ui/notification";
 
 const Contact = () => {
-    const { formData, isSubmitting, errors, handleChange, submitForm } = useContactForm();
+    const { formData, isSubmitting, errors, handleChange, submitForm } =
+        useContactForm();
     const { notification, showNotification } = useNotification();
 
     const socialLinks = [
         {
-            name: 'LinkedIn',
+            name: "LinkedIn",
             icon: <Linkedin size={24} />,
-            url: 'https://linkedin.com/in/alanborgesdev',
-            color: 'hover:text-primary',
+            url: "https://linkedin.com/in/alanborgesdev",
+            color: "hover:text-primary",
         },
         {
-            name: 'GitHub',
+            name: "GitHub",
             icon: <Github size={24} />,
-            url: 'https://github.com/alanborgesdev',
-            color: 'hover:text-primary',
+            url: "https://github.com/alanborgesdev",
+            color: "hover:text-primary",
         },
         {
-            name: 'Email',
+            name: "Email",
             icon: <Mail size={24} />,
-            url: 'mailto:alanborgesdev0@gmail.com',
-            color: 'hover:text-primary',
+            url: "mailto:alanborgesdev0@gmail.com",
+            color: "hover:text-primary",
         },
     ];
 
@@ -39,21 +40,25 @@ const Contact = () => {
 
         if (result.success) {
             showNotification(
-                'success',
-                'Mensagem enviada!',
-                'Obrigado pelo contato. Responderei em breve!',
+                "success",
+                "Mensagem enviada!",
+                "Obrigado pelo contato. Responderei em breve!",
             );
         } else {
             showNotification(
-                'error',
-                'Erro ao enviar',
-                result.error || 'Tente novamente ou entre em contato via email.',
+                "error",
+                "Erro ao enviar",
+                result.error ||
+                    "Tente novamente ou entre em contato via email.",
             );
         }
     };
 
     return (
-        <section id="contact" className="py-12 sm:py-16 md:py-20 px-4 sm:px-6 bg-secondary/20">
+        <section
+            id="contact"
+            className="py-12 sm:py-16 md:py-20 px-4 sm:px-6 bg-secondary/20"
+        >
             <div className="container mx-auto max-w-4xl">
                 <Notification {...notification} />
 
@@ -64,11 +69,14 @@ const Contact = () => {
                     transition={{ duration: 0.6 }}
                 >
                     <h2 className="font-mono text-2xl sm:text-3xl md:text-4xl font-bold mb-3 md:mb-4 text-center">
-                        <span className="text-accent">{'>'}</span> Vamos Trabalhar Juntos?
+                        <span className="text-accent">{">"}</span> Vamos
+                        Trabalhar Juntos?
                     </h2>
 
                     <p className="text-center text-muted-foreground mb-8 md:mb-12 text-base sm:text-lg">
-                        Estou aberto a oportunidades como Desenvolvedor Front-end ou projetos.
+                        Estou aberto a oportunidades como Desenvolvedor
+                        Front-end, pronto para resolver problemas reais e
+                        contribuir com um time de tecnologia.
                     </p>
 
                     <div className="grid md:grid-cols-2 gap-6 md:gap-8">
@@ -85,7 +93,7 @@ const Contact = () => {
                             </h3>
 
                             <div className="space-y-4">
-                                {socialLinks.map(link => (
+                                {socialLinks.map((link) => (
                                     <a
                                         key={link.name}
                                         href={link.url}
@@ -94,7 +102,9 @@ const Contact = () => {
                                         className={`flex items-center gap-4 p-4 glass-card rounded-lg hover:shadow-card hover:border-primary/40 transition-all duration-300 border-primary/20 text-foreground ${link.color}`}
                                     >
                                         {link.icon}
-                                        <span className="font-medium font-mono">{link.name}</span>
+                                        <span className="font-medium font-mono">
+                                            {link.name}
+                                        </span>
                                     </a>
                                 ))}
                             </div>
@@ -126,7 +136,11 @@ const Contact = () => {
                                         className="bg-background/50 border-primary/30 focus:border-primary"
                                         disabled={isSubmitting}
                                         aria-invalid={!!errors.name}
-                                        aria-describedby={errors.name ? 'name-error' : undefined}
+                                        aria-describedby={
+                                            errors.name
+                                                ? "name-error"
+                                                : undefined
+                                        }
                                     />
                                     {errors.name && (
                                         <p
@@ -155,7 +169,11 @@ const Contact = () => {
                                         className="bg-background/50 border-primary/30 focus:border-primary"
                                         disabled={isSubmitting}
                                         aria-invalid={!!errors.email}
-                                        aria-describedby={errors.email ? 'email-error' : undefined}
+                                        aria-describedby={
+                                            errors.email
+                                                ? "email-error"
+                                                : undefined
+                                        }
                                     />
                                     {errors.email && (
                                         <p
@@ -185,7 +203,9 @@ const Contact = () => {
                                         disabled={isSubmitting}
                                         aria-invalid={!!errors.message}
                                         aria-describedby={
-                                            errors.message ? 'message-error' : undefined
+                                            errors.message
+                                                ? "message-error"
+                                                : undefined
                                         }
                                     />
                                     {errors.message && (
@@ -204,7 +224,9 @@ const Contact = () => {
                                     disabled={isSubmitting}
                                 >
                                     {isSubmitting ? (
-                                        <span className="animate-pulse">Enviando...</span>
+                                        <span className="animate-pulse">
+                                            Enviando...
+                                        </span>
                                     ) : (
                                         <>
                                             Enviar Mensagem

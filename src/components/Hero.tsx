@@ -1,13 +1,15 @@
-import { memo, useCallback } from 'react';
-import { motion } from 'framer-motion';
-import { Download, ArrowRight, Terminal } from 'lucide-react';
-import { Button } from '@/components/ui/button';
-import { OptimizedImage } from '@/components/ui/optimized-image';
-import profilePhoto from '@/assets/profile-photo.webp';
+import profilePhoto from "@/assets/profile-photo.webp";
+import { Button } from "@/components/ui/button";
+import { OptimizedImage } from "@/components/ui/optimized-image";
+import { motion } from "framer-motion";
+import { ArrowRight, Download, Terminal } from "lucide-react";
+import { memo, useCallback } from "react";
 
 const Hero = memo(() => {
     const scrollToProjects = useCallback(() => {
-        document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' });
+        document
+            .getElementById("projects")
+            ?.scrollIntoView({ behavior: "smooth" });
     }, []);
 
     return (
@@ -43,23 +45,30 @@ const Hero = memo(() => {
                         {/* Terminal Output Style */}
                         <div className="font-mono text-base sm:text-lg mb-6 md:mb-8 text-left max-w-lg mx-auto md:mx-0">
                             <p className="text-muted-foreground mb-2">
-                                <span className="text-accent">{'>'}</span> role:{' '}
+                                <span className="text-accent">{">"}</span> role:{" "}
                                 <span className="text-primary font-semibold">
                                     Front-end Developer
                                 </span>
                             </p>
                             <p className="text-muted-foreground mb-2">
-                                <span className="text-accent">{'>'}</span> specialties: [
-                                <span className="text-primary"> "Componentização com React"</span>,{' '}
-                                <span className="text-primary">"UI Responsiva"</span>,{' '}
-                                <span className="text-primary">"Consumo de APIs REST"</span> ]
+                                <span className="text-accent">{">"}</span>{" "}
+                                mission:{" "}
+                                <span className="text-primary font-semibold">
+                                    "Resolver problemas reais com interfaces bem
+                                    construídas"
+                                </span>
                             </p>
                             <p className="text-muted-foreground">
-                                <span className="text-accent">{'>'}</span> stack:{' '}
-                                <span className="text-primary">React</span> |{' '}
-                                <span className="text-primary">TypeScript</span> |{' '}
-                                <span className="text-primary">JavaScript</span> |{' '}
-                                <span className="text-primary">Tailwind CSS</span>
+                                <span className="text-accent">{">"}</span>{" "}
+                                stack:{" "}
+                                <span className="text-primary">React</span> |{" "}
+                                <span className="text-primary">TypeScript</span>{" "}
+                                |{" "}
+                                <span className="text-primary">JavaScript</span>{" "}
+                                |{" "}
+                                <span className="text-primary">
+                                    Tailwind CSS
+                                </span>
                             </p>
                         </div>
 
@@ -103,7 +112,7 @@ const Hero = memo(() => {
 
                             <OptimizedImage
                                 src={profilePhoto}
-                                alt="Alan Borges - Front-end Developer especializado em React, TypeScript e interfaces modernas."
+                                alt="Alan Borges - Desenvolvedor Front-end focado em resolver problemas com interfaces bem construídas."
                                 className="relative rounded-full w-48 h-48 sm:w-64 sm:h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 object-cover border-4 border-primary/40 shadow-glow"
                                 priority
                             />
@@ -115,6 +124,6 @@ const Hero = memo(() => {
     );
 });
 
-Hero.displayName = 'Hero';
+Hero.displayName = "Hero";
 
 export default Hero;

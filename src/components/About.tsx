@@ -1,22 +1,25 @@
-import { motion } from 'framer-motion';
-import { Code2, Layout, Server } from 'lucide-react';
+import { motion } from "framer-motion";
+import { Code2, Layout, Server } from "lucide-react";
 
 const About = () => {
     const highlights = [
         {
             icon: <Code2 className="w-6 h-6" />,
-            title: 'Código Limpo',
-            description: 'Boas práticas de organização, legibilidade e componentização',
+            title: "Código Limpo",
+            description:
+                "Boas práticas de organização, legibilidade e componentização",
         },
         {
             icon: <Layout className="w-6 h-6" />,
-            title: 'Experiência do Usuário',
-            description: 'Interfaces responsivas, acessíveis e bem estruturadas',
+            title: "Experiência do Usuário",
+            description:
+                "Interfaces responsivas, acessíveis e bem estruturadas",
         },
         {
             icon: <Server className="w-6 h-6" />,
-            title: 'Integração com APIs',
-            description: 'Consumo de APIs REST com tratamento de estados e erros',
+            title: "Integração com APIs",
+            description:
+                "Consumo de APIs REST com tratamento de estados e erros",
         },
     ];
 
@@ -30,22 +33,27 @@ const About = () => {
                     transition={{ duration: 0.6 }}
                 >
                     <h2 className="font-mono text-2xl sm:text-3xl md:text-4xl font-bold mb-6 md:mb-8 text-center">
-                        <span className="text-accent">{'>'}</span> Sobre Mim
+                        <span className="text-accent">{">"}</span> Sobre Mim
                     </h2>
 
                     <div className="glass-card shadow-card rounded-xl md:rounded-2xl p-6 sm:p-8 mb-6 md:mb-8 border border-primary/20">
                         <p className="text-base sm:text-lg text-muted-foreground leading-relaxed mb-4 md:mb-6">
-                            Sou um desenvolvedor Front-end apaixonado por criar interfaces modernas,
-                            funcionais e acessíveis. Minha jornada no desenvolvimento web começou
-                            com curiosidade e evoluiu para uma dedicação constante em construir
-                            aplicações bem estruturadas, performáticas e fáceis de manter.
+                            Sou um desenvolvedor Front-end com foco em
+                            transformar problemas reais em interfaces
+                            funcionais, responsivas e bem construídas. Trabalho
+                            principalmente com React, TypeScript e Tailwind CSS,
+                            aplicando lógica sólida e boas práticas de código
+                            limpo.
                         </p>
                         <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-                            Acredito fortemente em código limpo, boa componentização e atenção à
-                            experiência do usuário. Meu objetivo é criar interfaces que não apenas
-                            funcionem bem, mas que sejam claras, escaláveis e fáceis de evoluir em
-                            equipe, sempre consumindo APIs bem definidas e seguindo boas práticas de
-                            desenvolvimento.
+                            Antes de migrar para tecnologia, passei anos
+                            resolvendo problemas em ambientes
+                            multidisciplinares: gestão de demandas, suporte a
+                            usuários e diagnóstico técnico. Essa trajetória me
+                            deu disciplina e uma abordagem orientada a solução,
+                            que hoje aplico no desenvolvimento de software,
+                            sempre buscando código legível, escalável e fácil de
+                            evoluir em equipe.
                         </p>
                     </div>
 
@@ -56,7 +64,10 @@ const About = () => {
                                 initial={{ opacity: 0, y: 20 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
-                                transition={{ duration: 0.5, delay: index * 0.1 }}
+                                transition={{
+                                    duration: 0.5,
+                                    delay: index * 0.1,
+                                }}
                                 className="glass-card shadow-card rounded-xl p-6 hover:shadow-glow hover:border-primary/40 transition-all duration-300 group border border-primary/20"
                             >
                                 <div className="w-12 h-12 rounded-lg gradient-primary flex items-center justify-center mb-4 group-hover:shadow-glow transition-all text-primary-foreground">
@@ -65,7 +76,9 @@ const About = () => {
                                 <h3 className="text-xl font-semibold mb-2 font-mono text-foreground">
                                     {item.title}
                                 </h3>
-                                <p className="text-muted-foreground">{item.description}</p>
+                                <p className="text-muted-foreground">
+                                    {item.description}
+                                </p>
                             </motion.div>
                         ))}
                     </div>
