@@ -6,10 +6,10 @@ const Skills = () => {
         {
             title: 'Frontend',
             skills: [
-                'JavaScript (ES6+)',
                 'TypeScript',
                 'React',
                 'Hooks',
+                'JavaScript (ES6+)',
                 'HTML5',
                 'CSS3',
                 'Tailwind CSS',
@@ -27,27 +27,19 @@ const Skills = () => {
                 'Axios / Fetch',
                 'Tratamento de erros',
                 'Gerenciamento de estado',
-                'Autenticação (JWT - básico)',
+                'Autenticação (JWT)',
                 'Swagger (leitura de documentação)',
             ],
         },
         {
-            title: 'Fundamentos de Back-end',
+            title: 'Noções de Back-end',
             skills: [
-                'Node.js (conceitos)',
-                'Express.js (estrutura de APIs)',
+                'Node.js',
+                'Express.js',
                 'Arquitetura REST',
-                'Requisições HTTP',
-                'Status Codes',
-            ],
-        },
-        {
-            title: 'Fundamentos de Dados',
-            skills: [
-                'PostgreSQL (básico)',
-                'SQL (básico)',
+                'PostgreSQL',
+                'SQL',
                 'CRUD',
-                'Modelagem Relacional (conceitos)',
             ],
         },
     ];

@@ -54,17 +54,19 @@ const Hero = memo(() => {
                                 <span className="text-accent">{">"}</span>{" "}
                                 mission:{" "}
                                 <span className="text-primary font-semibold">
-                                    "Resolver problemas reais com interfaces bem
-                                    construídas"
+                                    "Transformar problemas de usuário real em
+                                    interfaces que funcionam"
                                 </span>
                             </p>
                             <p className="text-muted-foreground">
                                 <span className="text-accent">{">"}</span>{" "}
                                 stack:{" "}
-                                <span className="text-primary">React</span> |{" "}
-                                <span className="text-primary">TypeScript</span>{" "}
+                                <span className="text-primary">
+                                    TypeScript
+                                </span>{" "}
+                                | <span className="text-primary">React</span>{" "}
                                 |{" "}
-                                <span className="text-primary">JavaScript</span>{" "}
+                                <span className="text-primary">Next.js</span>{" "}
                                 |{" "}
                                 <span className="text-primary">
                                     Tailwind CSS

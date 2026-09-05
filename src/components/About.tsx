@@ -7,19 +7,19 @@ const About = () => {
             icon: <Code2 className="w-6 h-6" />,
             title: "Código Limpo",
             description:
-                "Boas práticas de organização, legibilidade e componentização",
+                "Componentização e legibilidade pensadas para um time evoluir o projeto sem fricção",
         },
         {
             icon: <Layout className="w-6 h-6" />,
             title: "Experiência do Usuário",
             description:
-                "Interfaces responsivas, acessíveis e bem estruturadas",
+                "Interfaces mobile-first e acessíveis, com 100/100 em Acessibilidade e SEO no Lighthouse",
         },
         {
             icon: <Server className="w-6 h-6" />,
             title: "Integração com APIs",
             description:
-                "Consumo de APIs REST com tratamento de estados e erros",
+                "De REST a IA generativa, já integrei TMDB, Gemini e workflows de automação",
         },
     ];
 

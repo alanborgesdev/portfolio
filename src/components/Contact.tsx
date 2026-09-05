@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Mail, Linkedin, Github, Send } from "lucide-react";
+import { Mail, Linkedin, Github, Send, FileDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -17,19 +17,22 @@ const Contact = () => {
             name: "LinkedIn",
             icon: <Linkedin size={24} />,
             url: "https://linkedin.com/in/alanborgesdev",
-            color: "hover:text-primary",
         },
         {
             name: "GitHub",
             icon: <Github size={24} />,
             url: "https://github.com/alanborgesdev",
-            color: "hover:text-primary",
         },
         {
             name: "Email",
             icon: <Mail size={24} />,
             url: "mailto:alanborgesdev0@gmail.com",
-            color: "hover:text-primary",
+        },
+        {
+            name: "Download CV",
+            icon: <FileDown size={24} />,
+            url: "/cv-alan-borges.pdf",
+            download: true,
         },
     ];
 
@@ -75,8 +78,9 @@ const Contact = () => {
 
                     <p className="text-center text-muted-foreground mb-8 md:mb-12 text-base sm:text-lg">
                         Estou aberto a oportunidades como Desenvolvedor
-                        Front-end, pronto para resolver problemas reais e
-                        contribuir com um time de tecnologia.
+                        Front-end, no modelo remoto, híbrido ou presencial,
+                        pronto para resolver problemas reais e contribuir com
+                        um time de tecnologia.
                     </p>
 
                     <div className="grid md:grid-cols-2 gap-6 md:gap-8">
@@ -97,9 +101,16 @@ const Contact = () => {
                                     <a
                                         key={link.name}
                                         href={link.url}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className={`flex items-center gap-4 p-4 glass-card rounded-lg hover:shadow-card hover:border-primary/40 transition-all duration-300 border-primary/20 text-foreground ${link.color}`}
+                                        target={
+                                            link.download ? undefined : "_blank"
+                                        }
+                                        rel={
+                                            link.download
+                                                ? undefined
+                                                : "noopener noreferrer"
+                                        }
+                                        download={link.download}
+                                        className="flex items-center gap-4 p-4 glass-card rounded-lg hover:shadow-card hover:border-primary/40 transition-all duration-300 border-primary/20 text-foreground hover:text-primary"
                                     >
                                         {link.icon}
                                         <span className="font-medium font-mono">

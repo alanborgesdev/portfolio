@@ -11,9 +11,18 @@ import botflixVideo from "@/assets/project-botflix.mp4";
 const Projects = () => {
     const projects = [
         {
+            title: "BotFlix",
+            description:
+                "Assistente de recomendação de filmes que interpreta descrições livres do usuário (ex: 'algo leve pra assistir num domingo de chuva'). Optei por orquestrar a lógica de IA num workflow n8n em vez de back-end próprio, para desacoplar o front do processamento e iterar rápido nos prompts. O front consome esse workflow e cruza o resultado com a API do TMDB para trazer pôsteres, sinopse e nota reais.",
+            tags: ["JavaScript", "n8n", "Google Gemini", "TMDB API", "IA Generativa"],
+            demo: "https://alanborgesdev.github.io/botflix-n8n",
+            repo: "https://github.com/alanborgesdev/botflix-n8n",
+            image: botflixVideo,
+        },
+        {
             title: "Pet Shop Dev | Landing Page",
             description:
-                "Landing page responsiva para pet shop, desenvolvida com Next.js, com foco em otimização de SEO e performance. Implementação de animações suaves e abordagem mobile-first.",
+                "Landing page para pet shop com SSR em Next.js, priorizando SEO e performance — o objetivo era garantir que o conteúdo fosse indexável e o carregamento inicial rápido mesmo com imagens pesadas. Implementei lazy loading, animações leves e abordagem mobile-first. Resultado: 100/100 em Accessibility e SEO, com Performance 100 no desktop e 84+ no mobile no Lighthouse.",
             tags: ["Next.js", "TypeScript", "React", "Tailwind CSS", "SSR"],
             demo: "https://petdev-landing-nextjs.vercel.app",
             repo: "https://github.com/alanborgesdev/petdev-landing-nextjs",
@@ -22,8 +31,8 @@ const Projects = () => {
         {
             title: "Aura Design | Landing Page",
             description:
-                "Landing page orientada a conversão, com hierarquia visual, copy focada em produto e desenvolvimento mobile-first alinhado a um design system próprio.",
-            tags: ["HTML", "CSS", "JavaScript", "UI Design", "Responsividade"],
+                "Landing page de conversão construída a partir de um design system próprio (tokens de cor, tipografia e espaçamento documentados). Priorizei hierarquia visual e copy orientada a produto para guiar o usuário até o CTA, com layout mobile-first.",
+            tags: ["HTML", "CSS", "JavaScript", "UI Design", "Design System"],
             demo: "https://alanborgesdev.github.io/aura-design/",
             repo: "https://github.com/alanborgesdev/aura-design",
             image: auraImg,
@@ -31,27 +40,11 @@ const Projects = () => {
         {
             title: "Super Mario Galaxy | Landing Page Cinematográfica",
             description:
-                "Landing page cinematográfica desenvolvida como projeto de estudo, com hero em vídeo, carrossel de trailers e um design system próprio documentado (paleta, tipografia e tokens de animação). Projeto conceitual para fins educacionais/portfólio.",
+                "Projeto de estudo para explorar motion design avançado em CSS/JS puro: hero em vídeo, carrossel de trailers e transições sincronizadas, tudo sobre um design system próprio com tokens de animação documentados.",
             tags: ["HTML5", "CSS3", "JavaScript", "Motion Design"],
             demo: "https://alanborgesdev.github.io/super-mario-galaxy/",
             repo: "https://github.com/alanborgesdev/super-mario-galaxy",
             image: marioVideo,
-        },
-        {
-            title: "BotFlix",
-            description:
-                "Assistente web que recomenda filmes personalizados a partir de uma descrição livre do usuário. Integra um workflow em n8n com IA generativa (Google Gemini) e a API do TMDB.",
-            tags: [
-                "HTML",
-                "CSS",
-                "JavaScript",
-                "n8n",
-                "TMDB API",
-                "IA Generativa",
-            ],
-            demo: "https://alanborgesdev.github.io/botflix-n8n",
-            repo: "https://github.com/alanborgesdev/botflix-n8n",
-            image: botflixVideo,
         },
     ];
 
