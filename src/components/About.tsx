@@ -13,7 +13,7 @@ const About = () => {
             icon: <Layout className="w-6 h-6" />,
             title: "Experiência do Usuário",
             description:
-                "Interfaces mobile-first e acessíveis, com 100/100 em Acessibilidade e SEO no Lighthouse",
+                "Interfaces mobile-first e acessíveis, com 100/100 em Acessibilidade e SEO no PageSpeed Insights",
         },
         {
             icon: <Server className="w-6 h-6" />,

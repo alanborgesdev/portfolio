@@ -22,7 +22,7 @@ const Projects = () => {
         {
             title: "Pet Shop Dev | Landing Page",
             description:
-                "Landing page para pet shop com SSR em Next.js, priorizando SEO e performance — o objetivo era garantir que o conteúdo fosse indexável e o carregamento inicial rápido mesmo com imagens pesadas. Implementei lazy loading, animações leves e abordagem mobile-first. Resultado: 100/100 em Accessibility e SEO, com Performance 100 no desktop e 84+ no mobile no Lighthouse.",
+                "Landing page para pet shop com SSR em Next.js, priorizando SEO e performance — o objetivo era garantir que o conteúdo fosse indexável e o carregamento inicial rápido mesmo com imagens pesadas. Implementei lazy loading, animações leves e abordagem mobile-first. Resultado no PageSpeed Insights: 100/100 em Accessibility e SEO, e Performance 95 (mobile) / 100 (desktop).",
             tags: ["Next.js", "TypeScript", "React", "Tailwind CSS", "SSR"],
             demo: "https://petdev-landing-nextjs.vercel.app",
             repo: "https://github.com/alanborgesdev/petdev-landing-nextjs",
