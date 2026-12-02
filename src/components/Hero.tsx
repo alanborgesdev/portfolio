@@ -47,30 +47,24 @@ const Hero = memo(() => {
                             <p className="text-muted-foreground mb-2">
                                 <span className="text-accent">{">"}</span> role:{" "}
                                 <span className="text-primary font-semibold">
-                                    Front-end Developer
+                                    Full Stack Developer
                                 </span>
                             </p>
                             <p className="text-muted-foreground mb-2">
                                 <span className="text-accent">{">"}</span>{" "}
                                 mission:{" "}
                                 <span className="text-primary font-semibold">
-                                    "Transformar problemas de usuário real em
-                                    interfaces que funcionam"
+                                    "Transformar problemas reais em soluções
+                                    web, do front-end ao back-end"
                                 </span>
                             </p>
                             <p className="text-muted-foreground">
                                 <span className="text-accent">{">"}</span>{" "}
                                 stack:{" "}
-                                <span className="text-primary">
-                                    TypeScript
-                                </span>{" "}
-                                | <span className="text-primary">React</span>{" "}
-                                |{" "}
-                                <span className="text-primary">Next.js</span>{" "}
-                                |{" "}
-                                <span className="text-primary">
-                                    Tailwind CSS
-                                </span>
+                                <span className="text-primary">TypeScript</span>{" "}
+                                | <span className="text-primary">React</span> |{" "}
+                                <span className="text-primary">Node.js</span> |{" "}
+                                <span className="text-primary">PostgreSQL</span>
                             </p>
                         </div>
 
@@ -114,7 +108,7 @@ const Hero = memo(() => {
 
                             <OptimizedImage
                                 src={profilePhoto}
-                                alt="Alan Borges - Desenvolvedor Front-end focado em resolver problemas com interfaces bem construídas."
+                                alt="Alan Borges, Desenvolvedor Full Stack focado em resolver problemas reais com React, TypeScript e Node.js."
                                 className="relative rounded-full w-48 h-48 sm:w-64 sm:h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 object-cover border-4 border-primary/40 shadow-glow"
                                 priority
                             />

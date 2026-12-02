@@ -17,9 +17,9 @@ const About = () => {
         },
         {
             icon: <Server className="w-6 h-6" />,
-            title: "Integração com APIs",
+            title: "Back-end e APIs",
             description:
-                "De REST a IA generativa, já integrei TMDB, Gemini e workflows de automação",
+                "APIs REST com Node.js, Prisma e PostgreSQL, além de integrações com TMDB e Gemini",
         },
     ];
 
@@ -38,12 +38,13 @@ const About = () => {
 
                     <div className="glass-card shadow-card rounded-xl md:rounded-2xl p-6 sm:p-8 mb-6 md:mb-8 border border-primary/20">
                         <p className="text-base sm:text-lg text-muted-foreground leading-relaxed mb-4 md:mb-6">
-                            Sou um desenvolvedor Front-end com foco em
-                            transformar problemas reais em interfaces
-                            funcionais, responsivas e bem construídas. Trabalho
-                            principalmente com React, TypeScript e Tailwind CSS,
-                            aplicando lógica sólida e boas práticas de código
-                            limpo.
+                            Sou um desenvolvedor Full Stack com foco em
+                            transformar problemas reais em soluções web
+                            funcionais, responsivas e bem construídas, do
+                            front-end ao back-end. Trabalho principalmente com
+                            React, TypeScript e Node.js, com Tailwind CSS e
+                            PostgreSQL, aplicando lógica sólida e boas práticas
+                            de código limpo.
                         </p>
                         <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
                             Antes de migrar para tecnologia, passei anos
