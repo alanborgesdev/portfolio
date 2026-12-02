@@ -1,6 +1,8 @@
 # Portfólio Alan Borges
 
-Portfólio pessoal desenvolvido com React, TypeScript e Tailwind CSS, apresentando meus projetos e habilidades como Desenvolvedor Front-end.
+Portfólio pessoal desenvolvido com React, TypeScript e Tailwind CSS, apresentando meus projetos e habilidades como Desenvolvedor Full Stack.
+
+**Site:** [alanborgesdev.com.br](https://www.alanborgesdev.com.br)
 
 ## 🚀 Tecnologias
 
@@ -72,16 +74,6 @@ O portfólio foi desenvolvido mobile-first e é totalmente responsivo, funcionan
 - 💻 Tablets
 - 🖥️ Desktops
 
-## 🤝 Contribuindo
-
-Contribuições são sempre bem-vindas! Se você tem alguma sugestão:
-
-1. Faça um fork do projeto
-2. Crie uma branch para sua feature (`git checkout -b feature/MinhaFeature`)
-3. Commit suas mudanças (`git commit -m 'Adiciona MinhaFeature'`)
-4. Push para a branch (`git push origin feature/MinhaFeature`)
-5. Abra um Pull Request
-
 ## 📄 Licença
 
 Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
@@ -95,7 +87,5 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 - Email: alanborgesdev0@gmail.com
 
 ---
-
-⭐ Se este projeto te ajudou de alguma forma, considere dar uma estrela!
 
 Feito com ❤️ por Alan Borges
