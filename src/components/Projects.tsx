@@ -3,48 +3,58 @@ import { ExternalLink, Github } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 
+import movieflixImg from "@/assets/project-movieflix.webp";
+import syntaxWearImg from "@/assets/project-syntax-wear.webp";
 import landingImg from "@/assets/project-landing.webp";
 import auraImg from "@/assets/project-aura-design.webp";
-import marioVideo from "@/assets/project-super-mario-galaxy.mp4";
-import botflixVideo from "@/assets/project-botflix.mp4";
 
 const Projects = () => {
     const projects = [
         {
-            title: "BotFlix",
+            title: "MovieFlix API",
+            status: "Em desenvolvimento",
             description:
-                "Assistente de recomendação de filmes que interpreta descrições livres do usuário (ex: 'algo leve pra assistir num domingo de chuva'). Optei por orquestrar a lógica de IA num workflow n8n em vez de back-end próprio, para desacoplar o front do processamento e iterar rápido nos prompts. O front consome esse workflow e cruza o resultado com a API do TMDB para trazer pôsteres, sinopse e nota reais.",
-            tags: ["JavaScript", "n8n", "Google Gemini", "TMDB API", "IA Generativa"],
-            demo: "https://alanborgesdev.github.io/botflix-n8n",
-            repo: "https://github.com/alanborgesdev/botflix-n8n",
-            image: botflixVideo,
+                "API REST para gerenciar filmes, feita com Node.js, Express, Prisma e PostgreSQL. Roda em Docker e tem documentação interativa com Swagger.",
+            tags: [
+                "Node.js",
+                "Express",
+                "TypeScript",
+                "Prisma",
+                "PostgreSQL",
+                "Docker",
+                "Swagger",
+            ],
+            demo: "none",
+            repo: "https://github.com/alanborgesdev/movieflix-api",
+            image: movieflixImg,
+        },
+        {
+            title: "SyntaxWear",
+            status: "Em desenvolvimento",
+            description:
+                "SyntaxWear é uma vitrine de e-commerce de calçados, criada como aplicação frontend. O projeto apresenta a marca, permite explorar produtos por categoria e visualizar detalhes dos itens, além de oferecer telas de cadastro e login.",
+            tags: ["React", "TypeScript", "Tailwind CSS"],
+            demo: "https://syntax-wear-app-rose.vercel.app",
+            repo: "https://github.com/alanborgesdev/syntax-wear-app",
+            image: syntaxWearImg,
         },
         {
             title: "Pet Shop Dev | Landing Page",
             description:
-                "Landing page para pet shop com SSR em Next.js, priorizando SEO e performance — o objetivo era garantir que o conteúdo fosse indexável e o carregamento inicial rápido mesmo com imagens pesadas. Implementei lazy loading, animações leves e abordagem mobile-first. Resultado no PageSpeed Insights: 100/100 em Accessibility e SEO, e Performance 95 (mobile) / 100 (desktop).",
+                "Projeto de portfólio: landing page de pet shop com SSR em Next.js, priorizando SEO e performance. Usei lazy loading, animações leves e abordagem mobile-first. Resultado no PageSpeed Insights: 100/100 em Accessibility e SEO, e Performance 95 (mobile) / 100 (desktop).",
             tags: ["Next.js", "TypeScript", "React", "Tailwind CSS", "SSR"],
-            demo: "https://petdev-landing-nextjs.vercel.app",
+            demo: "https://alanborgesdev-petdev.vercel.app",
             repo: "https://github.com/alanborgesdev/petdev-landing-nextjs",
             image: landingImg,
         },
         {
             title: "Aura Design | Landing Page",
             description:
-                "Landing page de conversão construída a partir de um design system próprio (tokens de cor, tipografia e espaçamento documentados). Priorizei hierarquia visual e copy orientada a produto para guiar o usuário até o CTA, com layout mobile-first.",
+                "Projeto de portfólio: landing page com design system em variáveis CSS (cores, tipografia e espaçamento), hierarquia visual pensada para guiar até o CTA e layout mobile-first.",
             tags: ["HTML", "CSS", "JavaScript", "UI Design", "Design System"],
             demo: "https://alanborgesdev.github.io/aura-design/",
             repo: "https://github.com/alanborgesdev/aura-design",
             image: auraImg,
-        },
-        {
-            title: "Super Mario Galaxy | Landing Page Cinematográfica",
-            description:
-                "Projeto de estudo para explorar motion design avançado em CSS/JS puro: hero em vídeo, carrossel de trailers e transições sincronizadas, tudo sobre um design system próprio com tokens de animação documentados.",
-            tags: ["HTML5", "CSS3", "JavaScript", "Motion Design"],
-            demo: "https://alanborgesdev.github.io/super-mario-galaxy/",
-            repo: "https://github.com/alanborgesdev/super-mario-galaxy",
-            image: marioVideo,
         },
     ];
 
@@ -116,9 +126,19 @@ const Projects = () => {
                                 </div>
 
                                 <div className="p-5 sm:p-6 flex flex-col flex-grow">
-                                    <h3 className="text-lg sm:text-xl font-semibold mb-2 sm:mb-3 text-foreground group-hover:text-primary transition-colors font-mono">
-                                        {project.title}
-                                    </h3>
+                                    <div className="flex flex-wrap items-center gap-2 mb-2 sm:mb-3">
+                                        <h3 className="text-lg sm:text-xl font-semibold text-foreground group-hover:text-primary transition-colors font-mono">
+                                            {project.title}
+                                        </h3>
+                                        {project.status && (
+                                            <Badge
+                                                variant="secondary"
+                                                className="px-2 py-0.5 text-xs bg-accent/10 text-foreground border border-accent/40 font-mono"
+                                            >
+                                                {project.status}
+                                            </Badge>
+                                        )}
+                                    </div>
                                     <p className="text-sm sm:text-base text-muted-foreground mb-4 flex-grow">
                                         {project.description}
                                     </p>

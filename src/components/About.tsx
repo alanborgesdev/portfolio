@@ -19,7 +19,7 @@ const About = () => {
             icon: <Server className="w-6 h-6" />,
             title: "Back-end e APIs",
             description:
-                "APIs REST com Node.js, Prisma e PostgreSQL, além de integrações com TMDB e Gemini",
+                "APIs REST com Node.js, Prisma e PostgreSQL, rodando em Docker e documentadas com Swagger",
         },
     ];
 
