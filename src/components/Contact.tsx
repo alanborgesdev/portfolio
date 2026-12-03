@@ -73,14 +73,14 @@ const Contact = () => {
                 >
                     <h2 className="font-mono text-2xl sm:text-3xl md:text-4xl font-bold mb-3 md:mb-4 text-center">
                         <span className="text-accent">{">"}</span> Vamos
-                        Trabalhar Juntos?
+                        Conversar?
                     </h2>
 
                     <p className="text-center text-muted-foreground mb-8 md:mb-12 text-base sm:text-lg">
-                        Estou aberto a oportunidades como Desenvolvedor
-                        Front-end, no modelo remoto, híbrido ou presencial,
-                        pronto para resolver problemas reais e contribuir com
-                        um time de tecnologia.
+                        Estou aberto a oportunidades como Desenvolvedor Full
+                        Stack, no modelo remoto, híbrido ou presencial, pronto
+                        para resolver problemas reais e contribuir com um time
+                        de tecnologia.
                     </p>
 
                     <div className="grid md:grid-cols-2 gap-6 md:gap-8">
