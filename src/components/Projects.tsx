@@ -126,7 +126,7 @@ const Projects = () => {
                                 </div>
 
                                 <div className="p-5 sm:p-6 flex flex-col flex-grow">
-                                    <div className="flex flex-wrap items-center gap-2 mb-2 sm:mb-3">
+                                    <div className="flex flex-col items-start gap-2 mb-2 sm:mb-3">
                                         <h3 className="text-lg sm:text-xl font-semibold text-foreground group-hover:text-primary transition-colors font-mono">
                                             {project.title}
                                         </h3>
