@@ -54,8 +54,7 @@ const Hero = memo(() => {
                                 <span className="text-accent">{">"}</span>{" "}
                                 mission:{" "}
                                 <span className="text-primary font-semibold">
-                                    "Transformar problemas reais em soluções
-                                    web, do front-end ao back-end"
+                                    "Transformar problemas reais em soluções web"
                                 </span>
                             </p>
                             <p className="text-muted-foreground">
