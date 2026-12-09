@@ -31,8 +31,14 @@ const Projects = () => {
             title: "Syntax Wear",
             status: "Em desenvolvimento",
             description:
-                "Syntax Wear é uma vitrine de e-commerce de calçados, criada como aplicação frontend. O projeto apresenta a marca, permite explorar produtos por categoria e visualizar detalhes dos itens, além de oferecer telas de cadastro e login.",
-            tags: ["React", "TypeScript", "Tailwind CSS"],
+                "Syntax Wear é uma vitrine de e-commerce de calçados com catálogo, páginas de categoria e detalhe de produto, carrinho persistido no navegador e estimativa de frete por CEP via ViaCEP. Inclui telas de login e cadastro com validação de formulários.",
+            tags: [
+                "React",
+                "TypeScript",
+                "TanStack Router",
+                "Tailwind CSS",
+                "Zod",
+            ],
             demo: "https://syntax-wear-app-rose.vercel.app",
             repo: "https://github.com/alanborgesdev/syntax-wear-app",
             image: syntaxWearImg,
