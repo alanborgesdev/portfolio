@@ -12,7 +12,6 @@ const Projects = () => {
     const projects = [
         {
             title: "MovieFlix API",
-            status: "Em desenvolvimento",
             description:
                 "API REST para gerenciar filmes, feita com Node.js, Express, Prisma e PostgreSQL. Roda em Docker e tem documentação interativa com Swagger.",
             tags: [
@@ -29,10 +28,10 @@ const Projects = () => {
             image: movieflixImg,
         },
         {
-            title: "SyntaxWear",
+            title: "Syntax Wear",
             status: "Em desenvolvimento",
             description:
-                "SyntaxWear é uma vitrine de e-commerce de calçados, criada como aplicação frontend. O projeto apresenta a marca, permite explorar produtos por categoria e visualizar detalhes dos itens, além de oferecer telas de cadastro e login.",
+                "Syntax Wear é uma vitrine de e-commerce de calçados, criada como aplicação frontend. O projeto apresenta a marca, permite explorar produtos por categoria e visualizar detalhes dos itens, além de oferecer telas de cadastro e login.",
             tags: ["React", "TypeScript", "Tailwind CSS"],
             demo: "https://syntax-wear-app-rose.vercel.app",
             repo: "https://github.com/alanborgesdev/syntax-wear-app",
