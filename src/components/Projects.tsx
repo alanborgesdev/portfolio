@@ -65,7 +65,7 @@ const Projects = () => {
         {
             title: "Landing Page | Psicóloga",
             description:
-                "Site de demonstração para psicóloga clínica, com dados fictícios. Foco em acessibilidade, com skip link, aria-label e FAQ com details, SEO e conversão para agendamento, em layout responsivo e mobile-first.",
+                "Proposta de site institucional para psicóloga clínica, não contratada, com dados fictícios. Foco em acessibilidade, SEO e conversão para agendamento, em layout responsivo e mobile-first.",
             tags: ["HTML", "CSS", "JavaScript", "Acessibilidade", "SEO"],
             demo: "https://alanborgesdev.github.io/preview-psicologa/",
             repo: "https://github.com/alanborgesdev/preview-psicologa",
