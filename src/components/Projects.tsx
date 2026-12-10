@@ -7,6 +7,7 @@ import movieflixImg from "@/assets/project-movieflix.webp";
 import syntaxWearImg from "@/assets/project-syntax-wear.webp";
 import landingImg from "@/assets/project-landing.webp";
 import auraImg from "@/assets/project-aura-design.webp";
+import psicologaImg from "@/assets/project-psicologa.webp";
 
 const Projects = () => {
     const projects = [
@@ -60,6 +61,15 @@ const Projects = () => {
             demo: "https://alanborgesdev.github.io/aura-design/",
             repo: "https://github.com/alanborgesdev/aura-design",
             image: auraImg,
+        },
+        {
+            title: "Landing Page | Psicóloga",
+            description:
+                "Site de demonstração para psicóloga clínica, com dados fictícios. Foco em acessibilidade, com skip link, aria-label e FAQ com details, SEO e conversão para agendamento, em layout responsivo e mobile-first.",
+            tags: ["HTML", "CSS", "JavaScript", "Acessibilidade", "SEO"],
+            demo: "https://alanborgesdev.github.io/preview-psicologa/",
+            repo: "https://github.com/alanborgesdev/preview-psicologa",
+            image: psicologaImg,
         },
     ];
 
