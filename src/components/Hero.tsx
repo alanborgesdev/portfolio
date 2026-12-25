@@ -1,6 +1,5 @@
 import profilePhoto from "@/assets/profile-photo.webp";
 import { Button } from "@/components/ui/button";
-import { OptimizedImage } from "@/components/ui/optimized-image";
 import { motion } from "framer-motion";
 import { ArrowRight, Download, Terminal } from "lucide-react";
 import { memo, useCallback } from "react";
@@ -105,11 +104,13 @@ const Hero = memo(() => {
                             {/* Terminal Border Effect */}
                             <div className="absolute inset-0 rounded-full border-2 border-primary/30 animate-pulse"></div>
 
-                            <OptimizedImage
+                            <img
                                 src={profilePhoto}
                                 alt="Alan Borges, Desenvolvedor Full Stack focado em resolver problemas reais com React, TypeScript e Node.js."
+                                width={720}
+                                height={720}
+                                {...{ fetchpriority: "high" }}
                                 className="relative rounded-full w-48 h-48 sm:w-64 sm:h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 object-cover border-4 border-primary/40 shadow-glow"
-                                priority
                             />
                         </div>
                     </motion.div>

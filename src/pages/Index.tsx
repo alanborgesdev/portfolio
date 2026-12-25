@@ -1,9 +1,9 @@
 import { lazy, Suspense } from 'react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import Hero from '@/components/Hero';
 import { Skeleton } from '@/components/ui/skeleton';
 
-const Hero = lazy(() => import('@/components/Hero'));
 const About = lazy(() => import('@/components/About'));
 const Skills = lazy(() => import('@/components/Skills'));
 const Projects = lazy(() => import('@/components/Projects'));
@@ -18,9 +18,7 @@ const Index = () => {
             {/* Replaced BeamsBackground with a simple div for performance testing */}
             <Header />
             <main>
-                <Suspense fallback={<SectionSkeleton />}>
-                    <Hero />
-                </Suspense>
+                <Hero />
                 <Suspense fallback={<SectionSkeleton />}>
                     <About />
                 </Suspense>
