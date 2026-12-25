@@ -14,7 +14,7 @@ const Projects = () => {
         {
             title: "MovieFlix API",
             description:
-                "API REST para gerenciar filmes, feita com Node.js, Express, Prisma e PostgreSQL. Roda em Docker e tem documentação interativa com Swagger.",
+                "API REST para gerenciar filmes, feita com Node.js, Express, Prisma e PostgreSQL. Roda em Docker e tem documentação interativa com Swagger. O primeiro acesso pode levar cerca de um minuto.",
             tags: [
                 "Node.js",
                 "Express",
@@ -24,7 +24,7 @@ const Projects = () => {
                 "Docker",
                 "Swagger",
             ],
-            demo: "none",
+            demo: "https://movieflix-api-kt35.onrender.com/docs",
             repo: "https://github.com/alanborgesdev/movieflix-api",
             image: movieflixImg,
         },
