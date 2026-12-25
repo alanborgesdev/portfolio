@@ -69,7 +69,7 @@
         --popover-foreground: 220 13% 12%;
 
         /* Primary Colors - REGRA 2: Mesmo Hue, Lightness ajustada */
-        --primary: 142 76% 38%; /* #1a9f4a - mais escuro p/ contraste */
+        --primary: 142 76% 28%; /* mais escuro p/ contraste */
         --primary-foreground: 0 0% 100%; /* Texto branco em botões */
 
         /* Secondary Colors */
@@ -140,7 +140,7 @@
     }
 
     .light .gradient-primary {
-        background: linear-gradient(135deg, hsl(142 76% 32%), hsl(142 76% 42%));
+        background: linear-gradient(135deg, hsl(142 76% 24%), hsl(142 76% 28%));
     }
 
     .gradient-accent {
