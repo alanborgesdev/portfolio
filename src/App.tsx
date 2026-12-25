@@ -5,6 +5,7 @@ import { TooltipProvider } from '@/components/ui/tooltip';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { ThemeProvider } from 'next-themes';
+import { MotionConfig } from 'framer-motion';
 
 // Lazy load pages
 const Index = lazy(() => import('./pages/Index'));
@@ -41,12 +42,15 @@ const App = () => (
                         v7_relativeSplatPath: true,
                     }}
                 >
-                    <Suspense fallback={<PageLoader />}>
-                        <Routes>
-                            <Route path='/' element={<Index />} />
-                            <Route path='*' element={<NotFound />} />
-                        </Routes>
-                    </Suspense>
+                    {/* Reduz as animações se o sistema do visitante pedir */}
+                    <MotionConfig reducedMotion='user'>
+                        <Suspense fallback={<PageLoader />}>
+                            <Routes>
+                                <Route path='/' element={<Index />} />
+                                <Route path='*' element={<NotFound />} />
+                            </Routes>
+                        </Suspense>
+                    </MotionConfig>
                 </BrowserRouter>
             </TooltipProvider>
         </ThemeProvider>
