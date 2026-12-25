@@ -1,7 +1,6 @@
 import { lazy, Suspense } from 'react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-// import { BeamsBackground } from '@/components/ui/beams-background'; // Temporarily disabled for performance testing
 import { Skeleton } from '@/components/ui/skeleton';
 
 const Hero = lazy(() => import('@/components/Hero'));
