@@ -8,8 +8,15 @@ import { useNotification } from "@/hooks/useNotification";
 import { Notification } from "@/components/ui/notification";
 
 const Contact = () => {
-    const { formData, isSubmitting, errors, handleChange, submitForm } =
-        useContactForm();
+    const {
+        formData,
+        isSubmitting,
+        errors,
+        botcheck,
+        setBotcheck,
+        handleChange,
+        submitForm,
+    } = useContactForm();
     const { notification, showNotification } = useNotification();
 
     const socialLinks = [
@@ -130,6 +137,18 @@ const Contact = () => {
                             onSubmit={handleSubmit}
                             className="glass-card shadow-card rounded-xl p-5 sm:p-6 border-primary/20"
                         >
+                            {/* Campo isca contra spam */}
+                            <input
+                                type="checkbox"
+                                name="botcheck"
+                                className="hidden"
+                                tabIndex={-1}
+                                autoComplete="off"
+                                aria-hidden="true"
+                                checked={botcheck}
+                                onChange={(e) => setBotcheck(e.target.checked)}
+                            />
+
                             <div className="space-y-4">
                                 <div>
                                     <label

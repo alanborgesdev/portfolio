@@ -20,6 +20,8 @@ export const useContactForm = () => {
     email: '',
     message: '',
   });
+  // Campo isca: fica oculto, então só robôs o marcam
+  const [botcheck, setBotcheck] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [errors, setErrors] = useState<FormErrors>({});
 
@@ -74,6 +76,7 @@ export const useContactForm = () => {
           name: formData.name,
           email: formData.email,
           message: formData.message,
+          botcheck,
           subject: '📩 Nova mensagem do Portfólio - Alan Borges',
           from_name: 'Portfólio Alan Borges',
         }),
@@ -107,6 +110,8 @@ export const useContactForm = () => {
     formData,
     isSubmitting,
     errors,
+    botcheck,
+    setBotcheck,
     handleChange,
     submitForm,
     resetForm,
