@@ -14,7 +14,7 @@ const SectionSkeleton = () => <Skeleton className='h-[50vh] w-full mb-8' />;
 
 const Index = () => {
     return (
-        <div className='min-h-screen bg-gray-950 text-gray-50'>
+        <div className='min-h-screen bg-background text-foreground'>
             {' '}
             {/* Replaced BeamsBackground with a simple div for performance testing */}
             <Header />
