@@ -8,9 +8,29 @@ import syntaxWearImg from "@/assets/project-syntax-wear.webp";
 import landingImg from "@/assets/project-landing.webp";
 import auraImg from "@/assets/project-aura-design.webp";
 import psicologaImg from "@/assets/project-psicologa.webp";
+import scoreflowImg from "@/assets/project-scoreflow.webp";
 
 const Projects = () => {
     const projects = [
+                {
+            title: "ScoreFlow",
+            description:
+                "Plataforma para encontrar e abrir partituras em PDF, com busca, filtros, paginação e área do administrador protegida por login. Nota 100 em acessibilidade no Lighthouse nas páginas de lista e login. O primeiro acesso pode levar cerca de um minuto.",
+            tags: [
+                "React",
+                "TypeScript",
+                "Node.js",
+                "Fastify",
+                "Prisma",
+                "PostgreSQL",
+                "JWT",
+                "Vitest",
+            ],
+            demo: "https://scoreflow-frontend-one.vercel.app",
+            repo: "https://github.com/alanborgesdev/scoreflow-frontend",
+            image: scoreflowImg,
+        },
+
         {
             title: "MovieFlix API",
             description:
