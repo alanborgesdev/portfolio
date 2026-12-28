@@ -12,10 +12,10 @@ import scoreflowImg from "@/assets/project-scoreflow.webp";
 
 const Projects = () => {
     const projects = [
-                {
+        {
             title: "ScoreFlow",
             description:
-                "Plataforma para encontrar e abrir partituras em PDF, com busca, filtros, paginação e área do administrador protegida por login. Nota 100 em acessibilidade no Lighthouse nas páginas de lista e login. O primeiro acesso pode levar cerca de um minuto.",
+                "Plataforma para encontrar e abrir partituras em PDF, com busca, filtros e paginação. A área do administrador pode ser testada como visitante, sem senha e sem alterar dados. Nota 100 em acessibilidade no Lighthouse nas páginas de lista e da música.",
             tags: [
                 "React",
                 "TypeScript",
