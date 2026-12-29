@@ -15,7 +15,7 @@ const Projects = () => {
         {
             title: "ScoreFlow",
             description:
-                "Plataforma para encontrar e abrir partituras em PDF, com busca, filtros e paginação. A área do administrador pode ser testada como visitante, sem senha e sem alterar dados. Nota 100 em acessibilidade no Lighthouse nas páginas de lista e da música.",
+                "Plataforma para encontrar e abrir partituras em PDF, com busca, filtros e o Maestro, assistente com IA que responde perguntas sobre o catálogo. A área do administrador pode ser testada como visitante, sem senha e sem alterar dados. Nota 100 em acessibilidade no Lighthouse nas páginas de lista e da música.",
             tags: [
                 "React",
                 "TypeScript",
@@ -23,6 +23,8 @@ const Projects = () => {
                 "Fastify",
                 "Prisma",
                 "PostgreSQL",
+                "LangChain",
+                "Gemini",
                 "JWT",
                 "Vitest",
             ],
@@ -67,7 +69,7 @@ const Projects = () => {
         {
             title: "Pet Shop Dev | Landing Page",
             description:
-                "Projeto de portfólio: landing page de pet shop com SSR em Next.js, priorizando SEO e performance. Usei lazy loading, animações leves e abordagem mobile-first. Resultado no PageSpeed Insights: 100/100 em Accessibility e SEO, e Performance 95 (mobile) / 100 (desktop).",
+                "Projeto de portfólio: landing page de pet shop com SSR em Next.js, priorizando SEO e performance. Usei lazy loading, animações leves e abordagem mobile-first. Resultado no PageSpeed Insights: 100/100 em Accessibility e SEO, e Performance 95 no mobile e 100 no desktop.",
             tags: ["Next.js", "TypeScript", "React", "Tailwind CSS", "SSR"],
             demo: "https://alanborgesdev-petdev.vercel.app",
             repo: "https://github.com/alanborgesdev/petdev-landing-nextjs",
@@ -76,7 +78,7 @@ const Projects = () => {
         {
             title: "Aura Design | Landing Page",
             description:
-                "Projeto de portfólio: landing page com design system em variáveis CSS (cores, tipografia e espaçamento), hierarquia visual pensada para guiar até o CTA e layout mobile-first.",
+                "Projeto de portfólio: landing page com design system em variáveis CSS para cores, tipografia e espaçamento, hierarquia visual pensada para guiar até o CTA e layout mobile-first.",
             tags: ["HTML", "CSS", "JavaScript", "UI Design", "Design System"],
             demo: "https://alanborgesdev.github.io/aura-design/",
             repo: "https://github.com/alanborgesdev/aura-design",
