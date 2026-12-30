@@ -15,7 +15,7 @@ const Projects = () => {
         {
             title: "ScoreFlow",
             description:
-                "Plataforma para encontrar e abrir partituras em PDF, com busca, filtros e o Maestro, assistente com IA que responde perguntas sobre o catálogo. A área do administrador pode ser testada como visitante, sem senha e sem alterar dados. Nota 100 em acessibilidade no Lighthouse nas páginas de lista e da música.",
+                "API REST para gerenciar filmes, feita com Node.js, Express, Prisma e PostgreSQL. Roda em Docker e tem documentação interativa com Swagger.",
             tags: [
                 "React",
                 "TypeScript",
@@ -28,7 +28,7 @@ const Projects = () => {
                 "JWT",
                 "Vitest",
             ],
-            demo: "https://scoreflow-frontend-one.vercel.app",
+            demo: "none",
             repo: "https://github.com/alanborgesdev/scoreflow-frontend",
             image: scoreflowImg,
         },
