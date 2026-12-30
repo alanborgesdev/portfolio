@@ -15,7 +15,7 @@ const Projects = () => {
         {
             title: "ScoreFlow",
             description:
-                "API REST para gerenciar filmes, feita com Node.js, Express, Prisma e PostgreSQL. Roda em Docker e tem documentação interativa com Swagger.",
+                "Plataforma para encontrar e abrir partituras em PDF, com busca, filtros e o Maestro, assistente com IA que responde perguntas sobre o catálogo. A área do administrador pode ser testada como visitante, sem senha e sem alterar dados. Nota 100 em acessibilidade no Lighthouse nas páginas de lista e da música.",
             tags: [
                 "React",
                 "TypeScript",
@@ -28,7 +28,7 @@ const Projects = () => {
                 "JWT",
                 "Vitest",
             ],
-            demo: "none",
+            demo: "https://scoreflow-frontend-one.vercel.app",
             repo: "https://github.com/alanborgesdev/scoreflow-frontend",
             image: scoreflowImg,
         },
@@ -36,7 +36,7 @@ const Projects = () => {
         {
             title: "MovieFlix API",
             description:
-                "API REST para gerenciar filmes, feita com Node.js, Express, Prisma e PostgreSQL. Roda em Docker e tem documentação interativa com Swagger. O primeiro acesso pode levar cerca de um minuto.",
+                "API REST para gerenciar filmes, feita com Node.js, Express, Prisma e PostgreSQL. Roda em Docker e tem documentação interativa com Swagger.",
             tags: [
                 "Node.js",
                 "Express",
@@ -46,7 +46,7 @@ const Projects = () => {
                 "Docker",
                 "Swagger",
             ],
-            demo: "https://movieflix-api-kt35.onrender.com/docs",
+            demo: "none",
             repo: "https://github.com/alanborgesdev/movieflix-api",
             image: movieflixImg,
         },
